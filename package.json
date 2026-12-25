@@ -1,0 +1,9 @@
+{
+  "name": "database-access-test",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds and fixes common row-level security mistakes in a sample Postgres database",
+  "scripts": { "test": "node test.mjs" },
+  "dependencies": { "@electric-sql/pglite": "0.3.16" }
+}
